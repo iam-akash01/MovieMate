@@ -133,6 +133,10 @@ GitHub: https://github.com/iam-akash01
 
 LinkedIn: https://www.linkedin.com/in/akash-pandey-4b5816369/
 
+
+Try MovieMate here: (https://moviemateakash.streamlit.app/)
+
+Discover movies you'll love with AI-powered content-based movie recommendations.
 ---
 
 ⭐ If you find this project interesting, consider giving it a star!
