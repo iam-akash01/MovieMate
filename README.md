@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # 🎬 MovieMate - Movie Recommendation System
 
@@ -135,3 +136,7 @@ LinkedIn: https://www.linkedin.com/in/akash-pandey-4b5816369/
 ---
 
 ⭐ If you find this project interesting, consider giving it a star!
+=======
+# MovieMate
+A content-based movie recommendation system using Python and Machine Learning.
+>>>>>>> 4af76804944e1ad6bb9cae0e40d3f095bb785caa
